@@ -1,0 +1,102 @@
+# --- Logs ---
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- Diagnostic reports ---
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# --- Runtime data ---
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# --- Coverage ---
+coverage/
+*.lcov
+.nyc_output
+
+# --- Build outputs ---
+dist/
+
+# --- Compiled addons ---
+build/Release
+
+# --- Dependencies (never commit) ---
+node_modules/
+jspm_packages/
+web_modules/
+
+# --- TypeScript incremental cache ---
+*.tsbuildinfo
+
+# --- Package-manager caches ---
+.npm
+# (ESLint/Stylelint not used, but ignore caches if present)
+.eslintcache
+.stylelintcache
+
+# --- REPL history ---
+.node_repl_history
+
+# --- Pack artifacts ---
+*.tgz
+
+# --- dotenv files ---
+.env
+.env.*
+!.env.example
+
+# --- Bundler/tool caches ---
+.cache
+.parcel-cache
+.vite/
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# --- Framework build dirs (harmless if unused) ---
+.next
+out
+.nuxt
+.output
+.vuepress/dist
+.svelte-kit/
+**/.vitepress/dist
+**/.vitepress/cache
+.docusaurus
+.serverless/
+.fusebox/
+.dynamodb/
+.firebase/
+
+# --- Editor/IDE ---
+.vscode-test
+.vscode/
+.idea/
+
+# --- Yarn v3 (not used, but safe to ignore) ---
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# --- Turborepo cache ---
+.turbo/
+
+# --- pnpm virtual store (only if you set `virtual-store-dir` to ".pnpm") ---
+.pnpm/
+
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
+
+# --- Misc ---
+.lock-wscript
